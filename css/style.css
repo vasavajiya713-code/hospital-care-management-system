@@ -380,3 +380,17 @@ input:focus, select:focus, textarea:focus {
   .emergency-banner { padding: 24px; }
   .footer-grid { grid-template-columns: 1fr; }
 }
+
+
+/* Lucide icon consistency */
+[data-lucide] { width: 1.15em; height: 1.15em; stroke-width: 1.8; vertical-align: -0.16em; }
+.brand-mark [data-lucide] { width: 25px; height: 25px; }
+.menu-toggle [data-lucide] { width: 24px; height: 24px; }
+.avatar [data-lucide] { width: 42px; height: 42px; stroke-width: 1.5; }
+.doctor-photo [data-lucide] { width: 68px; height: 68px; stroke-width: 1.4; color: var(--primary); }
+.specialty [data-lucide], .dept-icon [data-lucide] { width: 25px; height: 25px; }
+.emergency-icon [data-lucide] { width: 25px; height: 25px; }
+.tiny-icon [data-lucide] { width: 16px; height: 16px; }
+.mini-icon [data-lucide] { width: 21px; height: 21px; }
+.input-wrap > span [data-lucide], .contact-item > span [data-lucide] { width: 19px; height: 19px; }
+.map-placeholder [data-lucide] { width: 32px; height: 32px; margin-bottom: 8px; }
